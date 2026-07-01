@@ -1,0 +1,38 @@
+{
+    "algorithm": "Ordinary Least Squares (OLS) Linear Regression",
+    "dataset": "iamsouravbanerjee/human-development-index-dataset",
+    "r2": 0.9988,
+    "mae": 0.0035,
+    "rmse": 0.0051,
+    "features": [
+        {
+            "name": "Life Expectancy at Birth",
+            "weight": 5.9,
+            "color": "bg-rose-500"
+        },
+        {
+            "name": "Expected Years of Schooling",
+            "weight": 12.6,
+            "color": "bg-blue-500"
+        },
+        {
+            "name": "Mean Years of Schooling",
+            "weight": 16.2,
+            "color": "bg-indigo-500"
+        },
+        {
+            "name": "Gross National Income (Log Scale)",
+            "weight": 65.3,
+            "color": "bg-emerald-500"
+        }
+    ],
+    "training_date": "July 01, 2026",
+    "dataset_size": 191,
+    "intercept": -0.3240862007699109,
+    "coefficients": [
+        0.004605625484563578,
+        0.009728965738459015,
+        0.012562223273884999,
+        0.05056146885009951
+    ]
+}
